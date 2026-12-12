@@ -1,0 +1,2 @@
+acf1901b0891bf0e49ae55bc05390aef27542f604279b1fe357a5fd4c1f11cca *artifacts/Image.gz
+334ae139c404755d841ef12c41d5b619514a0afcfc76fbe8382030efff4e449f *config/4.14.366-openela-violet-r8152.config
